@@ -1,0 +1,12 @@
+node_modules
+
+.env
+
+.direnv/
+.envrc
+
+.DS_Store
+
+/workspace/*
+
+/target
